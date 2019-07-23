@@ -12,7 +12,7 @@ distinguish distinct communication endpoints within a rank.
 Once established, channels exist in code in the form of *channel descriptors* that the user can employ for performing communications. 
 A single rank can exist per FPGA. Ranks involved in communication and the total number of ranks can then be dynamically altered without recompiling the program, by simply updating the routing configuration at each rank (see Development Workflow).
 
-### Point-to-point communications
+### [Point-to-point communications](#p2p)
 
 The user can declare a *send* or *receive *channel by specifying the number of elements to send, the data type of the elements, the source or destination rank, the port, and the communicator. Channels are
 implicitly closed when the specified number of elements have been sent or received.
