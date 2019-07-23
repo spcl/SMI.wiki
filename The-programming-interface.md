@@ -1,6 +1,8 @@
 
 SMI exposes primitives for both point-to-point and collective
-communications.
+communications. To use them, the user has to include the `smi.h` header in her own device programs.
+
+
 Communication in SMI codes is based on transient channels: when
 established, a streaming interface is exposed at the specified port at either
 end, allowing data to be streamed across the network using FIFO
@@ -10,7 +12,7 @@ The communication endpoints are uniquely identified by their **rank** and
 **port** parameters.  Ranks uniquely identify FPGA devices, and ports
 distinguish distinct communication endpoints within a rank.
 Once established, channels exist in code in the form of *channel descriptors* that the user can employ for performing communications. 
-A single rank can exist per FPGA. Ranks involved in communication and the total number of ranks can then be dynamically altered without recompiling the program, by simply updating the routing configuration at each rank (see Development Workflow).
+A single rank can exist per FPGA. Ranks involved in communication and the total number of ranks can then be dynamically altered without recompiling the program, by simply updating the routing configuration at each rank (see [Development Workflow](https://github.com/spcl/SMI/wiki/Development-workflow)).
 
 ### [Point-to-point communications](#p2p)
 
