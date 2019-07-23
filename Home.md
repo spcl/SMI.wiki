@@ -14,4 +14,7 @@ All the tests and evaluations have been performed on a set of Bittware 520N card
 each of them is equipped with 4 network connections operating at 40Gbit/s.
 
 
-The SMI interface is explained in detail in:  Tiziano De Matteis, Johannes de Fine Licht, Jakub Beraneck, Torsten Hoefler. *"Streaming Message Interface: High-Performance Distributed Memory Programming on Reconfigurable Hardware"*. Accepted at the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'19)
+The SMI interface is explained in details in:  Tiziano De Matteis, Johannes de Fine Licht, Jakub Beraneck, Torsten Hoefler. *"Streaming Message Interface: High-Performance Distributed Memory Programming on Reconfigurable Hardware"*. Accepted at the International Conference for High-Performance Computing, Networking, Storage and Analysis (SC'19)
+
+- The Programming Interface
+- The Development Workflow
