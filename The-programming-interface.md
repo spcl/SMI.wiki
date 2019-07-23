@@ -63,7 +63,7 @@ SMI_Channel SMI_Open_send_channel_ad(int count, SMI_Datatype type, int destinati
 SMI_Channel SMI_Open_recv_channel_ad(int count, SMI_Datatype type, int source, int port, SMI_Comm comm, int asynch_degree);
 ```
 
-### Collectives
+### [Collectives](#collectives)
 
 Collective communication is key to develop distributed applications that
 can scale to a large number of nodes. In collective operations, all ranks in a
