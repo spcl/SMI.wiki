@@ -1,4 +1,4 @@
-The development workflow of SMI applications is divided into two stages - compilation and runtime. There are several components that work together to compile your application with SMI properly. If you do not need to have a detailed control over this process, we provide a `CMake` function that automates most of it. If you need more fine-grained control, take a look at the detailed guide below.
+The development workflow of SMI applications is relatively complex, as there are several components that work together to compile your application with SMI properly. If you do not need to have a detailed control over this process, we provide a `CMake` function that automates most of it. If you need more fine-grained control, take a look at the [detailed guide](#manual-workflow).
 
 ## CMake workflow (recommended)
 The CMake function makes some simplifying assumptions to be easier to use:
