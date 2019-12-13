@@ -21,6 +21,15 @@ This function will run the whole SMI compilation workflow and output the compile
 
 Note that for this to work, you have to use the generated host header file in your host code. The header file, along with notes on how to use it with the CMake workflow, is described [below](#Using-the-generated-host-header).
 
+By default, the maximum number of supported ranks is 8. To change this, you have to specify an optional parameter can be specified in the CMake rule. The set of supported optional parameters is the following: 
+```
+smi_target(<target-name> <topology> <host-source> <device-sources> <num-ranks> <consecutive_reads> <max_num_ranks> <rendezvous>)
+smi_target(myprogram topology.json myprogram.cpp myprogram.cl 8 8 16 OFF)
+```
+- consecutive_reads - the number of consecutive reads to the same FIFO buffer performed by a Communication Kernels (descrived as *R* in the paper). By default is equal to 8;
+- max_num_ranks - the maximum number of ranks. This is used to generate resource efficient hardware. By default it is equal to 8;
+- rendezvous - boolean parameter indicating if rendezvous (ON) or eager (OFF) comminication mode must be used for point-to-point communications.
+
 ## Topology description
 Whether you use the CMake workflow or execute the SMI scripts manually, you always have to provide a topology description file which describes which program should be executed on which FPGAs and also describes the connections between FPGAs.
 
